@@ -1,2 +1,8 @@
 .vercel
 .env*.local
+node_modules
+.next
+out
+.env*
+.DS_Store
+*.log
